@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="125" height="125" alt="small me" src="https://github.com/user-attachments/assets/60b47dbe-ca58-41d4-9d53-9d349e5dc715" />
+<img width="125" height="125" alt="small me" src="https://github.com/user-attachments/assets/239536a3-2591-461a-be5b-d5b2e24d0c03" />
 
 
  # <img src="https://github.com/user-attachments/assets/2b86e697-a3c6-4460-88d1-86d4a4711225" height="27" width="27"> hello world, im emi <img src="https://github.com/user-attachments/assets/105bc143-5ed6-48eb-bdb2-65b18bc4b4ff" height="34" width="34">
